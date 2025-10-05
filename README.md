@@ -10,3 +10,10 @@ source env/bin/activate
 pip install -r requirements.txt
 flask --app app run -h 0.0.0.0 -p 8080
 ```
+
+## Запуск у Docker
+```bash
+docker-compose build
+docker-compose up
+```
+
